@@ -1,3 +1,3 @@
 Daftar kontribusi: 
-- [ ] Anggota 1 menambahkan satu baris teks di sini. 
-- [ ] Anggota 2 menambahkan satu baris teks di sini.  
+- [ Aku suka Nonton anime "Mushoku Tensei"] Anggota 1 menambahkan satu baris teks di sini. 
+- [ Saya suka Olahraga] Anggota 2 menambahkan satu baris teks di sini.  
